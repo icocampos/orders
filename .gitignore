@@ -1,0 +1,68 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/dist
+dist/
+build/
+*.log
+*.egg
+*.egg-info/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+banco.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+ENV/
+.env.venv
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Linting
+.ruff_cache/
+
+# FastAPI/Uvicorn
+*.asgi
+uvicorn.log
+
+# IDE Python specific
+.pylintrc
+*.sublime-project
+*.sublime-workspace
